@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Loop / PP1 · C++17</title><link rel="stylesheet" href="style.css">
+<link rel="icon" href="data:,"></head>
+<body>
+<header><div class="brand"><svg width="32" height="32" viewBox="0 0 32 32" role="img" aria-label="Loop"><rect width="32" height="32" rx="9" fill="#abf4be"/><path d="M8 10l6 6-6 6m9 0h7" fill="none" stroke="#173126" stroke-width="3"/></svg>Loop</div>
+<span class="course">KBTU &nbsp;/&nbsp; Principles of Programming 1</span>
+<button id="history">История <span id="count"></span></button><button id="transfer">Прогресс ↗</button></header>
+<div id="notice" hidden role="alert"></div>
+<main>
+<aside><section><div class="row"><strong>Задачи</strong><span id="score"></span></div>
+<progress id="overall" value="0" max="2"></progress>
+<input type="search" id="search" aria-label="Поиск" placeholder="Поиск по ID или названию"></section>
+<nav id="labs"></nav></aside>
+<article>
+<div id="tags"></div><h1 id="title"></h1>
+<div id="statement"></div><h2>Примеры</h2><div id="examples"></div>
+<button id="reference">Пересчитать эталон</button>
+</article>
+<section class="workspace">
+<div class="panel">
+<div class="bar"><b class="file"><span>Ｃ⁺⁺</span> main.cpp</b><label><input id="complete" type="checkbox" checked> Автодополнение</label><button id="reset">Сбросить шаблон</button></div>
+<div class="ide"><pre id="gutter" aria-hidden="true"></pre><textarea id="source" aria-label="Код C++" spellcheck="false" autocapitalize="off" autocomplete="off" wrap="off"></textarea></div>
+<div class="status"><span id="saved">Черновик</span><span id="position"></span><span>GCC · C++17</span></div>
+<div class="bar buttons"><button id="run">▷ &nbsp;Запустить на своём вводе</button><button id="stop" hidden>Стоп</button><button id="submit">Отправить <kbd>Ctrl ↵</kbd></button></div>
+</div>
+<div class="console panel">
+<div><b>Свой ввод</b><textarea id="stdin" placeholder="Введите данные" aria-label="Свой ввод" spellcheck="false"></textarea></div>
+<div><b>Результат</b><div role="status" id="result"></div></div>
+</div>
+<footer>Код и ввод отправляются в Compiler Explorer. Время приблизительное. Не отправляйте секреты.</footer>
+</section>
+</main>
+<dialog id="modal"><div class="row"><h2 id="heading"></h2><button id="close" aria-label="Закрыть">✕</button></div><div id="content"></div></dialog>
+<input type="file" id="import" accept=".json,application/json" hidden>
+<script src="editor.js"></script><script src="runner.js"></script><script src="app.js"></script>
+<script src="problems/lab01.js" onerror="this.dataset.missing='true'"></script>
+<script src="problems/lab02.js" onerror="this.dataset.missing='true'"></script>
+<script src="problems/lab03.js" onerror="this.dataset.missing='true'"></script>
+<script src="problems/lab04.js" onerror="this.dataset.missing='true'"></script>
+<script src="problems/lab05.js" onerror="this.dataset.missing='true'"></script>
+<script src="problems/lab06.js" onerror="this.dataset.missing='true'"></script>
+<script src="problems/lab07.js" onerror="this.dataset.missing='true'"></script>
+<script src="problems/lab08.js" onerror="this.dataset.missing='true'"></script>
+<script src="problems/lab09.js" onerror="this.dataset.missing='true'"></script>
+<script src="problems/lab10.js" onerror="this.dataset.missing='true'"></script>
+<script src="problems/lab_demo.js" onerror="this.dataset.missing='true'"></script>
+</body></html>
