@@ -1,0 +1,14 @@
+{
+  "name": "loop-pp1",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Browser-based C++17 practice trainer for KBTU Principles of Programming 1 (Lab 1-10) powered by Netlify Functions and Compiler Explorer.",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "check:syntax": "node tests/check-syntax.mjs"
+  }
+}
